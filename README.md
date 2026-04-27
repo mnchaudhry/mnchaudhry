@@ -35,6 +35,6 @@ Gemini · Claude API · WhatsApp Business API
 
 ## find me
 
-- 🌐 [iamnauman.com](https://iamnauman.com)
+- 🌐 [naumanchaudhry.me](https://naumanchaudhry.me)
 - 🚀 [brinn.app](https://brinn.app)
 - 📬 open to interesting conversations — especially if you're obsessed with AI memory, PKM, or building in Pakistan
