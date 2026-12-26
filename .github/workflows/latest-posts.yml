@@ -1,0 +1,23 @@
+name: Latest posts
+
+# Once a day. Commits as the GitHub bot and only when the list changed, so it adds nothing to anyone's contribution graph.
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/latest-posts.mjs
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest posts" README.md
+          git push
