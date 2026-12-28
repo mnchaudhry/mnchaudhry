@@ -17,9 +17,9 @@ I'm a software engineer in Islamabad. I founded [Opstin Technologies](https://ww
 ### Lately on the blog
 
 <!-- posts:start -->
-- [DeepSeek API pricing in 2026: when cheap is worth it](https://www.naumanchaudhry.me/blog/deepseek-api-pricing)
-- [Claude Code vs GitHub Copilot: different jobs in 2026](https://www.naumanchaudhry.me/blog/claude-code-vs-github-copilot)
-- [SaaS product development: 6 stages to first customers](https://www.naumanchaudhry.me/blog/saas-product-development)
+- [LLM development services: 8 on the menu, 3 to refuse](https://www.naumanchaudhry.me/blog/llm-development-services)
+- [Claude Code settings: 4 files and 12 commands to know](https://www.naumanchaudhry.me/blog/claude-code-commands)
+- [Claude Code limits: what Pro and Max actually give you](https://www.naumanchaudhry.me/blog/claude-usage-limits)
 <!-- posts:end -->
 
 ### Find me
