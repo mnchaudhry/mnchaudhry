@@ -17,9 +17,9 @@ I'm a software engineer in Islamabad. I founded [Opstin Technologies](https://ww
 ### Lately on the blog
 
 <!-- posts:start -->
-- [LLM development services: 8 on the menu, 3 to refuse](https://www.naumanchaudhry.me/blog/llm-development-services)
-- [Claude Code settings: 4 files and 12 commands to know](https://www.naumanchaudhry.me/blog/claude-code-commands)
-- [Claude Code limits: what Pro and Max actually give you](https://www.naumanchaudhry.me/blog/claude-usage-limits)
+- [AI agent guardrails: 7 rules to apply before launch](https://www.naumanchaudhry.me/blog/ai-agent-guardrails)
+- [AI automation for small business: 5 jobs that pay off](https://www.naumanchaudhry.me/blog/ai-agents-for-small-business)
+- [Zapier vs n8n: how each one bills you, and my pick](https://www.naumanchaudhry.me/blog/n8n-vs-zapier)
 <!-- posts:end -->
 
 ### Find me
